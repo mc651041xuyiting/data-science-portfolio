@@ -36,6 +36,7 @@ DSEC permits reproduction of statistical data with source attribution. The proje
 | Same-day visitor trips | 20,773,482 | 23,524,943 | +13.25% |
 | Overnight visitor trips | 18,632,699 | 16,544,417 | −11.21% |
 | Hotel guest registrations | 14,102,425 | 14,559,875 | +3.24% |
+| Same-day share of all visitor trips | 52.72% | 58.71% | +5.99 percentage points |
 | Official annual room occupancy | 90.8% | 89.4% | −1.4 percentage points |
 
 The period comparison gives additional context. Average annual arrivals in 2023–2025 remained 4.28% below the 2017–2019 average. Overnight trips were 13.91% lower, while same-day trips were 5.53% higher. Recovery accelerated within 2023–2025, so the 2025 endpoint and the three-year averages answer different questions. The 2025 arrival total exceeded the 2017–2019 annual average by 11.49%. These percentages use the stated baseline for each comparison. [Annual endpoints](https://github.com/mc651041xuyiting/macao-tourism-recovery/blob/main/tables/12_endpoint_2025_vs_2019_annual.csv), [visitor composition](https://github.com/mc651041xuyiting/macao-tourism-recovery/blob/main/tables/02_annual_counts_and_composition.csv), and [period averages](https://github.com/mc651041xuyiting/macao-tourism-recovery/blob/main/tables/03_period_scale_summary.csv).
