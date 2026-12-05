@@ -21,6 +21,17 @@ Total arrivals grew by 1.68%. Same-day trips increased by 2,751,461 and overnigh
 
 ![Recovery indices and the same-day share of Macao visitor trips by year](images/05_yearly_recovery_and_composition.png)
 
+The annual counts show how a small increase in total arrivals can coexist with a substantial shift toward day visits.
+
+| Visitor measure | 2019 | 2025 | Change |
+| --- | ---: | ---: | ---: |
+| Same-day trips | 20,773,482 | 23,524,943 | +2,751,461 trips |
+| Overnight trips | 18,632,699 | 16,544,417 | −2,088,282 trips |
+| All visitor trips | 39,406,181 | 40,069,360 | +663,179 trips |
+| Same-day share of all trips | 52.72% | 58.71% | +5.99 percentage points |
+
+Source: Macao Statistics and Census Service, Team 05 annual aggregation. [Download the annual figures](https://github.com/mc651041xuyiting/macao-tourism-recovery/blob/main/tables/02_annual_counts_and_composition.csv).
+
 **Method.** Our team compared 108 months of aggregate statistics from Macao's Statistics and Census Service. We compared matching calendar months across the baseline and recovery periods, then summed visitor trips for the two endpoint years.
 
 **My contribution.** I contributed to the analysis notebook and used the visitor mix to explain the recovery. I led slide design and production for our November presentation and helped present the findings. For the final presentation, I brought the team's text, figures and data together.
